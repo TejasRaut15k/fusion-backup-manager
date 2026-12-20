@@ -22,4 +22,8 @@ Export accessible projects from the active Autodesk Fusion hub into a new dated 
 
 Run python -B -m unittest -v from the extracted repository root with Python 3.11. Tests use synthetic files without Fusion. Live Fusion operation has not been validated for this release.
 
-Customized by Tejas with AI coding assistance from OpenAI Codex. Adapted from [bencarlson/FusionExporter](https://github.com/bencarlson/FusionExporter) and its [contributors](https://github.com/bencarlson/FusionExporter/graphs/contributors). Changes include hub confirmation, destination selection, collision handling, document safeguards, drawing exports, dependency reporting and archive checks. Distributed under the upstream [Unlicense](LICENSE).
+Customized by Tejas with AI coding assistance from OpenAI Codex. Adapted from [bencarlson/FusionExporter](https://github.com/bencarlson/FusionExporter) and its [contributors](https://github.com/bencarlson/FusionExporter/graphs/contributors). Changes include hub confirmation, destination selection, collision handling, document safeguards, drawing exports, dependency reporting and archive checks.
+
+## License
+
+Fusion Backup Manager, including the changes made for this project, is released under [The Unlicense](LICENSE), the same license used by FusionExporter.
