@@ -1,0 +1,11 @@
+{
+  "autodeskProduct": "Fusion360",
+  "type": "script",
+  "id": "0e45db83-1aca-4a47-8352-a61c30457520",
+  "author": "Tejas",
+  "description": {
+    "": "Back up accessible projects in the active hub to a new local folder."
+  },
+  "version": "1.0.0",
+  "supportedOS": "windows|mac"
+}
