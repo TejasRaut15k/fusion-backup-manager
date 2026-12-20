@@ -22,10 +22,10 @@ Export accessible projects from the active Autodesk Fusion hub into a new dated 
 
 Run python -B -m unittest -v from the extracted repository root with Python 3.11. Tests use synthetic files without Fusion. Live Fusion operation has not been validated for this release.
 
-Customized by Tejas with AI coding assistance from OpenAI Codex. Adapted from [bencarlson/FusionExporter](https://github.com/bencarlson/FusionExporter) and its [contributors](https://github.com/bencarlson/FusionExporter/graphs/contributors). Changes include hub confirmation, destination selection, collision handling, document safeguards, drawing exports, dependency reporting and archive checks.
+Customized by Tejas with AI coding assistance from OpenAI Codex. The original project is [aconz2/Fusion360Exporter](https://github.com/aconz2/Fusion360Exporter). Thanks to [its contributors](https://github.com/aconz2/Fusion360Exporter/graphs/contributors) and to Ben Carlson for [his fork](https://github.com/bencarlson/FusionExporter), which served as the starting point for this version. Changes include hub confirmation, destination selection, collision handling, document safeguards, drawing exports, dependency reporting and archive checks.
 
 ## License
 
 Tejas's contributions to Fusion Backup Manager are licensed under the [MIT License](LICENSE). Include the copyright and permission notice when distributing copies or substantial portions of those contributions.
 
-The original code from [FusionExporter](https://github.com/bencarlson/FusionExporter) remains under [The Unlicense](LICENSE-UPSTREAM). The MIT terms apply only to the new contributions.
+The upstream code from [Fusion360Exporter](https://github.com/aconz2/Fusion360Exporter) and [Ben's fork](https://github.com/bencarlson/FusionExporter) remains under [The Unlicense](LICENSE-UPSTREAM). The MIT terms apply only to the new contributions.
