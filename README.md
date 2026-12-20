@@ -26,4 +26,6 @@ Customized by Tejas with AI coding assistance from OpenAI Codex. Adapted from [b
 
 ## License
 
-Fusion Backup Manager, including the changes made for this project, is released under [The Unlicense](LICENSE), the same license used by FusionExporter.
+Tejas's contributions to Fusion Backup Manager are licensed under the [MIT License](LICENSE). Include the copyright and permission notice when distributing copies or substantial portions of those contributions.
+
+The original code from [FusionExporter](https://github.com/bencarlson/FusionExporter) remains under [The Unlicense](LICENSE-UPSTREAM). The MIT terms apply only to the new contributions.
